@@ -1,0 +1,4 @@
+name: DonutTestServer
+version: '1.0-SNAPSHOT'
+main: dvie.xyz.donutTestServer.DonutTestServer
+api-version: '1.21'
